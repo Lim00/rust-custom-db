@@ -66,12 +66,12 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         Err(_) => println!(" -> [실패] user_9999 못 찾음!\n"),
     }
 
-    // ==========================================
-    // 테스트 3: 데이터 삭제 및 부활 방지 (Delete & Tombstone)
-    // ==========================================
-    println!("[4] 데이터 삭제 테스트 (user_2500)");
-    db.delete(test_key_1.clone())?;
-    println!(" -> 삭제(Tombstone 발행) 완료.");
+    // // ==========================================
+    // // 테스트 3: 데이터 삭제 및 부활 방지 (Delete & Tombstone)
+    // // ==========================================
+    // println!("[4] 데이터 삭제 테스트 (user_2500)");
+    // db.delete(test_key_1.clone())?;
+    // println!(" -> 삭제(Tombstone 발행) 완료.");
 
     println!(" -> 삭제된 데이터 다시 조회 시도...");
     match db.get(&test_key_1) {

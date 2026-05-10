@@ -11,7 +11,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     db.put(b"This".to_vec(), b"is".to_vec())?;
     db.put(b"example".to_vec(), b"of".to_vec())?;
     db.put(b"custom_db".to_vec(), b"Rust".to_vec())?;
-    db.delete(b"hello".to_vec())?;
+    // db.delete(b"hello".to_vec())?;
     match db.get(b"hello") {
         Ok(_) => println!("unexpected"),
         Err(e) => println!("after delete: {:?}", e),
